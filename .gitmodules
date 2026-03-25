@@ -1,0 +1,9 @@
+[submodule "team_1"]
+	path = team_1
+	url = https://github.com/GechuProject/Gechu-frontend
+[submodule "team_2"]
+	path = team_2
+	url = https://github.com/team-201-created/FE
+[submodule "team3"]
+	path = team3
+	url = https://github.com/modoo-marble-team/Blue_Marble-frontend
